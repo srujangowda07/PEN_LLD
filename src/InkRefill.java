@@ -1,11 +1,12 @@
-public class GelRefill implements Refill {
+package src;
+public class InkRefill implements Refill {
 
-    int ink = 110;
+    int ink = 120;
 
     public void write() {
         if (ink > 0) {
-            System.out.println("Gel ink smooth flow...");
-            ink -= 12;
+            System.out.println("Ink flowing...");
+            ink -= 15;
         } else {
             System.out.println("No ink left!");
         }

@@ -1,3 +1,4 @@
+package src;
 public class Click implements Start {
 
     public void open() {

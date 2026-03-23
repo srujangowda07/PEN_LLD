@@ -1,3 +1,4 @@
+package src;
 public class PenFactory {
 
     public static Pen getPen(String type, String color, String startType) {

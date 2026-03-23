@@ -1,11 +1,12 @@
-public class InkRefill implements Refill {
+package src;
+public class BallRefill implements Refill {
 
-    int ink = 120;
+    int ink = 100;
 
     public void write() {
         if (ink > 0) {
-            System.out.println("Ink flowing...");
-            ink -= 15;
+            System.out.println("Ball refill writing...");
+            ink -= 10;
         } else {
             System.out.println("No ink left!");
         }

@@ -1,3 +1,4 @@
+package src;
 public class Cap implements Start {
 
     public void open() {
